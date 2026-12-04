@@ -1,0 +1,161 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="container py-5">
+    <!-- HEADER -->
+    <div class="text-center mb-5">
+        <span class="badge bg-primary bg-opacity-10 text-primary px-3 py-2 fw-semibold mb-2">Bagan Organisasi & Tugas Pokok</span>
+        <h2 class="fw-bold text-dark">Struktur RT 05 / RW 12</h2>
+        <p class="text-muted">Pedoman Organisasi dan Tugas Fungsi Pengurus Lingkungan</p>
+    </div>
+
+    <!-- BAGAN STRUKTUR (TREE VIEW) -->
+    <div class="card border-0 shadow-sm rounded-4 p-4 mb-5 text-center bg-light">
+        <h5 class="fw-bold text-dark mb-4"><i class="fa-solid fa-sitemap text-primary me-2"></i>Bagan Struktur Hirarki</h5>
+        
+        <!-- KETUA & PENASEHAT -->
+        <div class="d-flex justify-content-center gap-3 mb-4 flex-wrap">
+            <div class="card border-2 border-secondary shadow-sm p-3 bg-white" style="min-width: 220px;">
+                <small class="text-muted fw-bold d-block">PENASEHAT</small>
+                <span class="fw-bold text-dark">Fitrawansyah</span>
+            </div>
+            <div class="card border-2 border-primary shadow-sm p-3 bg-primary text-white" style="min-width: 240px;">
+                <small class="text-white-50 fw-bold d-block">KETUA RT 05</small>
+                <span class="fw-bold fs-5">GUNAWAN</span>
+            </div>
+        </div>
+
+        <i class="fa-solid fa-arrow-down text-muted fs-4 mb-3"></i>
+
+        <!-- SEKRETARIS & BENDAHARA -->
+        <div class="d-flex justify-content-center gap-4 mb-4 flex-wrap">
+            <div class="card border-0 shadow-sm p-3 bg-white" style="min-width: 240px;">
+                <small class="text-primary fw-bold d-block">SEKRETARIS</small>
+                <span class="fw-semibold text-dark">Heri Purwanto</span>
+            </div>
+            <div class="card border-0 shadow-sm p-3 bg-white" style="min-width: 240px;">
+                <small class="text-success fw-bold d-block">BENDAHARA</small>
+                <span class="fw-semibold text-dark">Sukanto & M. Ehwanto</span>
+            </div>
+        </div>
+
+        <i class="fa-solid fa-arrow-down text-muted fs-4 mb-3"></i>
+
+        <!-- DIVISI / KOORDINATOR -->
+        <div class="d-flex justify-content-center gap-3 flex-wrap">
+            <span class="badge bg-white text-dark border p-2 fw-normal"><i class="fa-solid fa-bullhorn text-primary me-1"></i> Humas</span>
+            <span class="badge bg-white text-dark border p-2 fw-normal"><i class="fa-solid fa-helmet-safety text-primary me-1"></i> Pembangunan</span>
+            <span class="badge bg-white text-dark border p-2 fw-normal"><i class="fa-solid fa-shield-halved text-primary me-1"></i> Keamanan</span>
+            <span class="badge bg-white text-dark border p-2 fw-normal"><i class="fa-solid fa-hand-holding-heart text-primary me-1"></i> Sosial</span>
+            <span class="badge bg-white text-dark border p-2 fw-normal"><i class="fa-solid fa-volleyball text-primary me-1"></i> Pemuda & Olahraga</span>
+            <span class="badge bg-white text-dark border p-2 fw-normal"><i class="fa-solid fa-store text-primary me-1"></i> UMKM</span>
+            <span class="badge bg-white text-dark border p-2 fw-normal"><i class="fa-solid fa-people-roof text-primary me-1"></i> Koor Blok</span>
+        </div>
+    </div>
+
+    <!-- RINCIAN TUGAS DAN FUNGSI (TUPOKSI) -->
+    <h4 class="fw-bold text-dark mb-4 border-start border-4 border-primary ps-3">Tugas dan Fungsi (Tupoksi) Pengurus</h4>
+    
+    <div class="accordion shadow-sm rounded-4 overflow-hidden" id="tupoksiAccordion">
+        
+        <!-- Sekretaris -->
+        <div class="accordion-item border-0 border-bottom">
+            <h2 class="accordion-header">
+                <button class="accordion-button fw-bold text-dark" type="button" data-bs-toggle="collapse" data-bs-target="#tupoksiSekretaris">
+                    <i class="fa-solid fa-file-signature text-primary me-2"></i> Tugas & Fungsi Sekretaris
+                </button>
+            </h2>
+            <div id="tupoksiSekretaris" class="accordion-collapse collapse show" data-bs-parent="#tupoksiAccordion">
+                <div class="accordion-body bg-light">
+                    <ol class="mb-0 text-secondary">
+                        <li>Menyelenggarakan administrasi ke-RT-an</li>
+                        <li>Memberi saran dan pertimbangan kepada Ketua RT untuk kemajuan lingkungan</li>
+                        <li>Membuat surat-menyurat</li>
+                        <li>Meng-update data warga</li>
+                        <li>Melaksanakan tugas-tugas tertentu yang diberikan oleh Ketua RT</li>
+                        <li>Melaksanakan tugas dan fungsi Ketua RT ketika Ketua RT berhalangan</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bendahara -->
+        <div class="accordion-item border-0 border-bottom">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed fw-bold text-dark" type="button" data-bs-toggle="collapse" data-bs-target="#tupoksiBendahara">
+                    <i class="fa-solid fa-wallet text-success me-2"></i> Tugas & Fungsi Bendahara
+                </button>
+            </h2>
+            <div id="tupoksiBendahara" class="accordion-collapse collapse" data-bs-parent="#tupoksiAccordion">
+                <div class="accordion-body bg-light">
+                    <ol class="mb-0 text-secondary">
+                        <li>Menyelenggarakan administrasi keuangan RT</li>
+                        <li>Mengelola penerimaan dan pengeluaran keuangan RT</li>
+                        <li>Membukukan dan menyusun laporan keuangan ke-RT-an</li>
+                        <li>Mencatat kekayaan dan inventaris RT</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+
+        <!-- Humas -->
+        <div class="accordion-item border-0 border-bottom">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed fw-bold text-dark" type="button" data-bs-toggle="collapse" data-bs-target="#tupoksiHumas">
+                    <i class="fa-solid fa-bullhorn text-info me-2"></i> Bidang Humas
+                </button>
+            </h2>
+            <div id="tupoksiHumas" class="accordion-collapse collapse" data-bs-parent="#tupoksiAccordion">
+                <div class="accordion-body bg-light">
+                    <ul class="mb-0 text-secondary">
+                        <li>Mempublikasikan dan menginformasikan setiap kegiatan kepada warga maupun pihak-pihak yang membutuhkan</li>
+                        <li>Mempublikasikan setiap kegiatan ke-RT-an lewat lisan, media sosial / website dengan seijin Ketua RT</li>
+                        <li>Menerima usulan dan keluhan warga untuk diteruskan kepada pengurus RT agar dicarikan solusi terbaik</li>
+                        <li>Mendokumentasikan setiap kegiatan ke-RT-an</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Keamanan & Kebersihan -->
+        <div class="accordion-item border-0 border-bottom">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed fw-bold text-dark" type="button" data-bs-toggle="collapse" data-bs-target="#tupoksiKeamanan">
+                    <i class="fa-solid fa-shield-halved text-danger me-2"></i> Bidang Keamanan, Ketertiban & Kebersihan Lingkungan
+                </button>
+            </h2>
+            <div id="tupoksiKeamanan" class="accordion-collapse collapse" data-bs-parent="#tupoksiAccordion">
+                <div class="accordion-body bg-light">
+                    <ul class="mb-0 text-secondary">
+                        <li>Bertanggung jawab terhadap aktivitas keamanan, ketertiban, kebersihan, keindahan, dan kesehatan lingkungan RT 05</li>
+                        <li>Berhak menegur warga yang tidak melaporkan diri saat tinggal di RT 05 / RW 12</li>
+                        <li>Berhak menegur warga yang mengganggu ketertiban, melanggar tata tertib, atau tidak aktif ronda/ronda malam</li>
+                        <li>Mengorganisir dan mengajak warga untuk gotong royong / kerja bakti rutin</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Koordinator Blok -->
+        <div class="accordion-item border-0">
+            <h2 class="accordion-header">
+                <button class="accordion-button collapsed fw-bold text-dark" type="button" data-bs-toggle="collapse" data-bs-target="#tupoksiKoorBlok">
+                    <i class="fa-solid fa-users-rectangle text-warning me-2"></i> Koordinator Blok
+                </button>
+            </h2>
+            <div id="tupoksiKoorBlok" class="accordion-collapse collapse" data-bs-parent="#tupoksiAccordion">
+                <div class="accordion-body bg-light">
+                    <ul class="mb-0 text-secondary">
+                        <li>Menjadi wakil blok dalam menyampaikan aspirasi warga dan menjaga persatuan blok</li>
+                        <li>Mendata warga baru yang datang di lingkungan RT dan warga yang pindah</li>
+                        <li>Menampung iuran bulanan warga untuk disetorkan ke bendahara RT</li>
+                        <li>Berhak menegur warga yang tidak taat tata tertib atau pembayaran iuran</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+{% endblock %}

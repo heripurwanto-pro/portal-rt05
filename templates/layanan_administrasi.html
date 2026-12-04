@@ -1,0 +1,130 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="container py-5">
+    <!-- HEADER -->
+    <div class="text-center mb-5">
+        <span class="badge bg-primary bg-opacity-10 text-primary px-3 py-2 fw-semibold mb-2">Pelayanan Administrasi</span>
+        <h2 class="fw-bold text-dark">Administrasi Kependudukan</h2>
+        <p class="text-muted">Layanan pembuatan surat pengantar dan kelengkapan administrasi warga RT 05 / RW 12.</p>
+    </div>
+
+    <!-- ALUR PENGAJUAN -->
+    <div class="card border-0 shadow-sm rounded-4 p-4 mb-5">
+        <h5 class="fw-bold text-dark mb-4 text-center">
+            <i class="fa-solid fa-diagram-project text-primary me-2"></i> Alur Pengajuan Surat Pengantar
+        </h5>
+        <div class="row g-4 text-center">
+            <div class="col-md-4">
+                <div class="p-3 bg-light rounded-4 h-100">
+                    <div class="bg-primary text-white rounded-circle mx-auto mb-3 d-flex align-items-center justify-content-center fw-bold fs-5" style="width: 50px; height: 50px;">1</div>
+                    <h6 class="fw-bold text-dark">Siapkan Dokumen</h6>
+                    <p class="text-muted small mb-0">Siapkan foto/scan KTP, KK, dan dokumen pendukung sesuai kebutuhan layanan.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="p-3 bg-light rounded-4 h-100">
+                    <div class="bg-primary text-white rounded-circle mx-auto mb-3 d-flex align-items-center justify-content-center fw-bold fs-5" style="width: 50px; height: 50px;">2</div>
+                    <h6 class="fw-bold text-dark">Hubungi Sekretaris</h6>
+                    <p class="text-muted small mb-0">Ajukan permohonan via pesan WhatsApp Sekretaris RT dengan menginfokan maksud pengurusan.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="p-3 bg-light rounded-4 h-100">
+                    <div class="bg-primary text-white rounded-circle mx-auto mb-3 d-flex align-items-center justify-content-center fw-bold fs-5" style="width: 50px; height: 50px;">3</div>
+                    <h6 class="fw-bold text-dark">Penerbitan Surat</h6>
+                    <p class="text-muted small mb-0">Sekretaris akan memverifikasi data dan menerbitkan surat pengantar fisik/digital bertanda tangan.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- DAFTAR LAYANAN SURAT -->
+    <h4 class="fw-bold text-dark mb-4 border-start border-4 border-primary ps-3">Jenis Layanan Surat</h4>
+    <div class="row g-4 mb-5">
+        <!-- Card 1 -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card border-0 shadow-sm rounded-4 p-4 h-100">
+                <div class="bg-primary bg-opacity-10 text-primary p-3 rounded-circle d-inline-block mb-3" style="width: fit-content;">
+                    <i class="fa-solid fa-id-card fs-4"></i>
+                </div>
+                <h6 class="fw-bold text-dark">Pengantar KTP & KK Baru / Pindah</h6>
+                <p class="text-muted small">Untuk pengurusan pembuatan KTP baru, pembaruan status KK, atau pindah masuk/keluar domisili.</p>
+                <small class="text-primary fw-semibold"><i class="fa-solid fa-circle-info me-1"></i> Syarat: FC KK & KTP lama</small>
+            </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card border-0 shadow-sm rounded-4 p-4 h-100">
+                <div class="bg-success bg-opacity-10 text-success p-3 rounded-circle d-inline-block mb-3" style="width: fit-content;">
+                    <i class="fa-solid fa-house-user fs-4"></i>
+                </div>
+                <h6 class="fw-bold text-dark">Surat Keterangan Domisili</h6>
+                <p class="text-muted small">Diberikan kepada warga penghuni tetap maupun kontrak/sewa sebagai bukti domisili resmi di RT 05.</p>
+                <small class="text-success fw-semibold"><i class="fa-solid fa-circle-info me-1"></i> Syarat: KTP & Bukti Hunian</small>
+            </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card border-0 shadow-sm rounded-4 p-4 h-100">
+                <div class="bg-warning bg-opacity-10 text-warning p-3 rounded-circle d-inline-block mb-3" style="width: fit-content;">
+                    <i class="fa-solid fa-briefcase fs-4"></i>
+                </div>
+                <h6 class="fw-bold text-dark">Surat Keterangan Usaha (SKU)</h6>
+                <p class="text-muted small">Pengantar untuk keperluan legalitas UMKM/Usaha warga ke pihak Kelurahan/Kecamatan.</p>
+                <small class="text-warning fw-semibold"><i class="fa-solid fa-circle-info me-1"></i> Syarat: Nama & Jenis Usaha</small>
+            </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card border-0 shadow-sm rounded-4 p-4 h-100">
+                <div class="bg-info bg-opacity-10 text-info p-3 rounded-circle d-inline-block mb-3" style="width: fit-content;">
+                    <i class="fa-solid fa-heart-circle-check fs-4"></i>
+                </div>
+                <h6 class="fw-bold text-dark">Pengantar Pernikahan (N1-N4)</h6>
+                <p class="text-muted small">Surat pengantar awal bagi warga yang hendak mengurus administrasi pernikahan ke KUA/Catatan Sipil.</p>
+                <small class="text-info fw-semibold"><i class="fa-solid fa-circle-info me-1"></i> Syarat: FC KTP, KK & Akta Lahir</small>
+            </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card border-0 shadow-sm rounded-4 p-4 h-100">
+                <div class="bg-danger bg-opacity-10 text-danger p-3 rounded-circle d-inline-block mb-3" style="width: fit-content;">
+                    <i class="fa-solid fa-hand-holding-dollar fs-4"></i>
+                </div>
+                <h6 class="fw-bold text-dark">Keterangan Tidak Mampu (SKTM)</h6>
+                <p class="text-muted small">Pengantar untuk pengajuan bantuan sosial, keringanan biaya sekolah, atau layanan kesehatan BPJS.</p>
+                <small class="text-danger fw-semibold"><i class="fa-solid fa-circle-info me-1"></i> Syarat: FC KK & KTP</small>
+            </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card border-0 shadow-sm rounded-4 p-4 h-100">
+                <div class="bg-secondary bg-opacity-10 text-secondary p-3 rounded-circle d-inline-block mb-3" style="width: fit-content;">
+                    <i class="fa-solid fa-file-contract fs-4"></i>
+                </div>
+                <h6 class="fw-bold text-dark">Surat Keterangan Umum / Lainnya</h6>
+                <p class="text-muted small">Layanan surat keterangan umum untuk keperluan kepolisian, perbankan, atau instansi terkait.</p>
+                <small class="text-secondary fw-semibold"><i class="fa-solid fa-circle-info me-1"></i> Syarat: Menyesuaikan kebutuhan</small>
+            </div>
+        </div>
+    </div>
+
+    <!-- HUBUNGI SEKRETARIS BANNER -->
+    <div class="bg-primary text-white rounded-4 p-4 d-flex flex-column flex-md-row align-items-center justify-content-between shadow-sm">
+        <div class="mb-3 mb-md-0">
+            <h5 class="fw-bold mb-1"><i class="fa-solid fa-headset me-2"></i> Butuh Bantuan Administrasi?</h5>
+            <p class="mb-0 text-white-50">Silakan hubungi Tim Sekretaris RT 05 untuk konsultasi dan pembuatan surat.</p>
+        </div>
+        <a href="https://wa.me/628123456789" target="_blank" class="btn btn-light text-primary fw-bold px-4 py-2 rounded-pill">
+            <i class="fa-brands fa-whatsapp text-success me-2"></i> Hubungi Sekretaris
+        </a>
+    </div>
+</div>
+
+{% endblock %}

@@ -1,0 +1,206 @@
+{% extends "base.html" %}
+
+{% block content %}
+<style>
+    /* Card Main Box Visi Misi */
+    .main-single-card {
+        background: #ffffff;
+        border: 1px solid #e2e8f0;
+        border-radius: 20px;
+        padding: 40px 45px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
+        position: relative;
+        overflow: hidden;
+    }
+
+    /* Accent Line Gradient Top */
+    .main-single-card::before {
+        content: '';
+        position: absolute;
+        top: 0; left: 0; right: 0;
+        height: 5px;
+        background: linear-gradient(90deg, #2563eb 0%, #3b82f6 50%, #60a5fa 100%);
+    }
+
+    /* Box Highlight Visi */
+    .visi-highlight-box {
+        background: linear-gradient(135deg, #eff6ff 0%, #f8fafc 100%);
+        border-left: 5px solid #2563eb;
+        border-top: 1px solid #e2e8f0;
+        border-right: 1px solid #e2e8f0;
+        border-bottom: 1px solid #e2e8f0;
+        border-radius: 12px;
+        padding: 24px 28px;
+    }
+
+    .visi-text {
+        font-size: 1.08rem;
+        line-height: 1.8;
+        color: #1e293b;
+        font-weight: 500;
+        font-style: italic;
+        text-align: justify;
+    }
+
+    /* Sub Box Container Misi (Vertikal) */
+    .sub-single-box {
+        background-color: #f8fafc;
+        border: 1px solid #e2e8f0;
+        border-radius: 16px;
+        padding: 24px;
+    }
+
+    .sub-single-box .border-bottom {
+        border-color: #e2e8f0 !important;
+    }
+
+    /* Icon Style */
+    .box-icon {
+        width: 40px;
+        height: 40px;
+        border-radius: 10px;
+        background: #eff6ff;
+        color: #2563eb;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.05rem;
+        flex-shrink: 0;
+    }
+
+    .box-title {
+        font-size: 0.95rem;
+        font-weight: 700;
+        color: #0f172a;
+        line-height: 1.3;
+    }
+
+    .box-sub {
+        font-size: 0.82rem;
+        color: #64748b;
+    }
+
+    @media (max-width: 768px) {
+        .main-single-card {
+            padding: 25px 20px;
+        }
+        .sub-single-box, .visi-highlight-box {
+            padding: 20px 16px;
+        }
+    }
+</style>
+
+<div class="container my-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-10">
+            
+            <!-- SINGLE CARD VISI MISI -->
+            <div class="main-single-card">
+                
+                <!-- HEADER CARD -->
+                <div class="d-flex align-items-center justify-content-between flex-wrap gap-3 mb-4 pb-3 border-bottom">
+                    <div class="d-flex align-items-center gap-3">
+                        <div class="bg-primary bg-opacity-10 text-primary p-3 rounded-3">
+                            <i class="fa-solid fa-bullseye fs-4"></i>
+                        </div>
+                        <div>
+                            <h3 class="fw-bold text-dark mb-0" style="letter-spacing: -0.5px;">Visi & Misi RT 05</h3>
+                            <small class="text-muted">Arah Pengembangan & Komitmen Bersama</small>
+                        </div>
+                    </div>
+                    <span class="badge bg-primary bg-opacity-10 text-primary px-3 py-2 rounded-pill fw-semibold small">
+                        <i class="fa-solid fa-award me-1"></i> Periode 2025 - 2028
+                    </span>
+                </div>
+
+                <!-- SEKSI VISI UTAMA -->
+                <h6 class="fw-bold text-dark mb-3">
+                    <i class="fa-solid fa-eye text-primary me-2"></i>Visi Lingkungan
+                </h6>
+                <div class="visi-highlight-box mb-4">
+                    <p class="visi-text mb-0">
+                        "Terwujudnya lingkungan RT 05 yang aman, harmonis, transparan, dan berdaya saing melalui pelayanan administrasi berbasis digital serta semangat gotong royong warga."
+                    </p>
+                </div>
+
+                <!-- SEKSI MISI UTAMA (SUSUNAN VERTIKAL) -->
+                <h6 class="fw-bold text-dark mb-3">
+                    <i class="fa-solid fa-list-check text-primary me-2"></i>Misi Utama Pengurus & Warga
+                </h6>
+                <div class="sub-single-box mt-3">
+                    <div class="d-flex flex-column gap-3">
+                        
+                        <!-- Misi 1 -->
+                        <div class="d-flex align-items-center gap-3 pb-3 border-bottom">
+                            <div class="box-icon">
+                                <i class="fa-solid fa-shield-halved"></i>
+                            </div>
+                            <div>
+                                <div class="box-title">Keamanan & Ketertiban</div>
+                                <div class="box-sub">Mengoptimalkan sistem siskamling dan keandalan sistem portal lingkungan terpadu.</div>
+                            </div>
+                        </div>
+
+                        <!-- Misi 2 -->
+                        <div class="d-flex align-items-center gap-3 pb-3 border-bottom">
+                            <div class="box-icon">
+                                <i class="fa-solid fa-scale-balanced"></i>
+                            </div>
+                            <div>
+                                <div class="box-title">Transparansi & Akuntabilitas</div>
+                                <div class="box-sub">Mewujudkan pengelolaan kas RT dan laporan administrasi yang terbuka serta rapi.</div>
+                            </div>
+                        </div>
+
+                        <!-- Misi 3 -->
+                        <div class="d-flex align-items-center gap-3 pb-3 border-bottom">
+                            <div class="box-icon">
+                                <i class="fa-solid fa-laptop-code"></i>
+                            </div>
+                            <div>
+                                <div class="box-title">Digitalisasi Pelayanan Warga</div>
+                                <div class="box-sub">Mempermudah pengurusan surat pengantar dan akses informasi via Portal Web RT 05.</div>
+                            </div>
+                        </div>
+
+                        <!-- Misi 4 -->
+                        <div class="d-flex align-items-center gap-3 pb-3 border-bottom">
+                            <div class="box-icon">
+                                <i class="fa-solid fa-users"></i>
+                            </div>
+                            <div>
+                                <div class="box-title">Kerukunan & Kebersamaan</div>
+                                <div class="box-sub">Mempererat tali silaturahmi antarwarga melalui kegiatan sosial, keagamaan, dan olahraga.</div>
+                            </div>
+                        </div>
+
+                        <!-- Misi 5 -->
+                        <div class="d-flex align-items-center gap-3">
+                            <div class="box-icon">
+                                <i class="fa-solid fa-leaf"></i>
+                            </div>
+                            <div>
+                                <div class="box-title">Kebersihan & Keasrian</div>
+                                <div class="box-sub">Menjaga kebersihan drainase, pengolahan sampah, dan keasrian fasilitas umum secara rutin.</div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- FOOTER CARD -->
+                <div class="pt-3 border-top border-light mt-4 d-flex justify-content-between align-items-center flex-wrap gap-2">
+                    <small class="text-muted">
+                        <i class="fa-solid fa-check-double text-success me-1"></i> Disepakati oleh Pengurus & Warga RT 05
+                    </small>
+                    <small class="text-muted">
+                        RT 05 / RW 12 Grand Mutiara Gading
+                    </small>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</div>
+{% endblock %}

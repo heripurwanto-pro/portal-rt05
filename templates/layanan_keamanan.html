@@ -1,0 +1,103 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="container py-5">
+    <!-- HEADER -->
+    <div class="text-center mb-5">
+        <span class="badge bg-primary bg-opacity-10 text-primary px-3 py-2 fw-semibold mb-2">Ketertiban & Keselamatan</span>
+        <h2 class="fw-bold text-dark">Keamanan Wilayah</h2>
+        <p class="text-muted">Fasilitas penunjang keamanan, siskamling, dan tata tertib lingkungan RT 05 / RW 12.</p>
+    </div>
+
+    <!-- FASILITAS KEAMANAN UTAMA -->
+    <div class="row g-4 mb-5">
+        <div class="col-md-4">
+            <div class="card border-0 shadow-sm rounded-4 text-center p-4 h-100">
+                <div class="bg-primary bg-opacity-10 text-primary rounded-circle mx-auto mb-3 d-flex align-items-center justify-content-center" style="width: 60px; height: 60px;">
+                    <i class="fa-solid fa-shield-halved fs-3"></i>
+                </div>
+                <h5 class="fw-bold text-dark">Pos Keamanan RT 05</h5>
+                <p class="text-muted small mb-0">Pos penjagaan utama yang aktif menjaga situasi lingkungan dan memantau lalu lalang warga/tamu.</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card border-0 shadow-sm rounded-4 text-center p-4 h-100">
+                <div class="bg-success bg-opacity-10 text-success rounded-circle mx-auto mb-3 d-flex align-items-center justify-content-center" style="width: 60px; height: 60px;">
+                    <i class="fa-solid fa-door-closed fs-3"></i>
+                </div>
+                <h5 class="fw-bold text-dark">Sistem Portal Satu Pintu</h5>
+                <p class="text-muted small mb-0">Akses masuk terbatas malam hari mulai pukul 23:00 WIB demi menjaga keamanan warga saat beristirahat.</p>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card border-0 shadow-sm rounded-4 text-center p-4 h-100">
+                <div class="bg-warning bg-opacity-10 text-warning rounded-circle mx-auto mb-3 d-flex align-items-center justify-content-center" style="width: 60px; height: 60px;">
+                    <i class="fa-solid fa-users-line fs-3"></i>
+                </div>
+                <h5 class="fw-bold text-dark">Ronda & Patroli Malam</h5>
+                <p class="text-muted small mb-0">Kegiatan siskamling dan rondamalam berkala oleh warga dan petugas keamanan lingkungan.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- TATA TERTIB & ATURAN TAMU -->
+    <div class="row g-4 mb-5">
+        <div class="col-lg-7">
+            <div class="card border-0 shadow-sm rounded-4 p-4 h-100">
+                <h5 class="fw-bold text-dark mb-3">
+                    <i class="fa-solid fa-list-check text-primary me-2"></i> Tata Tertib Tamu & Pendatang
+                </h5>
+                <ul class="list-group list-group-flush">
+                    <li class="list-group-item bg-transparent px-0 py-2 text-secondary">
+                        <i class="fa-solid fa-check-circle text-success me-2"></i> <strong>Wajib Lapor 1x24 Jam:</strong> Tamu yang menginap lebih dari 1x24 jam wajib melapor kepada Ketua RT / Koor Blok.
+                    </li>
+                    <li class="list-group-item bg-transparent px-0 py-2 text-secondary">
+                        <i class="fa-solid fa-check-circle text-success me-2"></i> <strong>Pemberitahuan Pindah/Kontrak:</strong> Warga baru/kontrak wajib menyerahkan FC KTP dan KK kepada Koordinator Blok.
+                    </li>
+                    <li class="list-group-item bg-transparent px-0 py-2 text-secondary">
+                        <i class="fa-solid fa-check-circle text-success me-2"></i> <strong>Batas Kecepatan Kendaraan:</strong> Kendaraan bermotor wajib melaju pelan (maks. 20 km/jam) di dalam lingkungan perumahan.
+                    </li>
+                    <li class="list-group-item bg-transparent px-0 py-2 text-secondary">
+                        <i class="fa-solid fa-check-circle text-success me-2"></i> <strong>Parkir Kendaraan:</strong> Tidak memarkir kendaraan yang mengganggu akses jalan atau halaman tetangga.
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- KONTAK DARURAT KEAMANAN -->
+        <div class="col-lg-5">
+            <div class="card border-0 shadow-sm rounded-4 p-4 h-100 bg-light">
+                <h5 class="fw-bold text-dark mb-3">
+                    <i class="fa-solid fa-phone-volume text-danger me-2"></i> Kontak Darurat Keamanan
+                </h5>
+                <p class="text-muted small mb-4">Jika terjadi hal mencurigakan atau keadaan darurat, segera hubungi kontak berikut:</p>
+
+                <div class="d-flex align-items-center mb-3 bg-white p-3 rounded-3 shadow-sm">
+                    <div class="bg-danger text-white p-2 rounded-3 me-3">
+                        <i class="fa-solid fa-shield fs-5"></i>
+                    </div>
+                    <div>
+                        <small class="text-muted d-block fw-semibold">Pos Lingkungan RT 05</small>
+                        <span class="fw-bold text-dark">0812-XXXX-XXXX</span>
+                    </div>
+                </div>
+
+                <div class="d-flex align-items-center bg-white p-3 rounded-3 shadow-sm">
+                    <div class="bg-primary text-white p-2 rounded-3 me-3">
+                        <i class="fa-solid fa-user-shield fs-5"></i>
+                    </div>
+                    <div>
+                        <small class="text-muted d-block fw-semibold">Koordinator Keamanan</small>
+                        <span class="fw-bold text-dark">Bpk. Joko Prayitno</span>
+                     <div>   
+                        <span class="fw-bold text-dark">Bpk. Wahono</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+{% endblock %}

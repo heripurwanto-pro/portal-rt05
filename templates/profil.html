@@ -1,0 +1,205 @@
+{% extends "base.html" %}
+
+{% block content %}
+<style>
+    /* Card Main Box Profil */
+    .profile-single-card {
+        background: #ffffff;
+        border: 1px solid #e2e8f0;
+        border-radius: 20px;
+        padding: 40px 45px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
+        position: relative;
+        overflow: hidden;
+    }
+
+    /* Accent Line Gradient Top */
+    .profile-single-card::before {
+        content: '';
+        position: absolute;
+        top: 0; left: 0; right: 0;
+        height: 5px;
+        background: linear-gradient(90deg, #2563eb 0%, #3b82f6 50%, #60a5fa 100%);
+    }
+
+    /* Tipografi Paragraf Utama */
+    .profile-lead {
+        font-size: 1.02rem;
+        line-height: 1.8;
+        color: #334155;
+        text-align: justify;
+        text-justify: inter-word;
+    }
+
+    .profile-lead strong {
+        color: #0f172a;
+    }
+
+    /* 1 Box Container Khusus 4 Pilar (Vertikal) */
+    .pilar-single-box {
+        background-color: #f8fafc;
+        border: 1px solid #e2e8f0;
+        border-radius: 16px;
+        padding: 24px;
+    }
+
+    .pilar-single-box .border-bottom {
+        border-color: #e2e8f0 !important;
+    }
+
+    /* Icon & Font Size Pilar */
+    .pilar-icon {
+        width: 42px;
+        height: 42px;
+        border-radius: 10px;
+        background: #eff6ff;
+        color: #2563eb;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.1rem;
+        flex-shrink: 0;
+    }
+
+    .pilar-title {
+        font-size: 0.98rem;
+        font-weight: 700;
+        color: #0f172a;
+        line-height: 1.3;
+    }
+
+    .pilar-sub {
+        font-size: 0.82rem;
+        color: #2563eb;
+        font-weight: 600;
+    }
+
+    /* Deskripsi Tambahan untuk Pilar */
+    .pilar-desc {
+        font-size: 0.85rem;
+        color: #64748b;
+        margin-top: 4px;
+        margin-bottom: 0;
+        line-height: 1.5;
+    }
+
+    /* Responsive Adjustment untuk HP */
+    @media (max-width: 768px) {
+        .profile-single-card {
+            padding: 25px 20px;
+        }
+        .pilar-single-box {
+            padding: 20px 16px;
+        }
+    }
+</style>
+
+<div class="container my-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-10">
+            
+            <!-- SINGLE CARD UTAMA PROFIL RT 05 -->
+            <div class="profile-single-card">
+                
+                <!-- HEADER CARD -->
+                <div class="d-flex align-items-center justify-content-between flex-wrap gap-3 mb-4 pb-3 border-bottom">
+                    <div class="d-flex align-items-center gap-3">
+                        <div class="bg-primary bg-opacity-10 text-primary p-3 rounded-3">
+                            <i class="fa-solid fa-building-user fs-4"></i>
+                        </div>
+                        <div>
+                            <h3 class="fw-bold text-dark mb-0" style="letter-spacing: -0.5px;">Profil Lingkungan RT 05</h3>
+                            <small class="text-muted">Perumahan Grand Mutiara Gading</small>
+                        </div>
+                    </div>
+                    <span class="badge bg-primary bg-opacity-10 text-primary px-3 py-2 rounded-pill fw-semibold small">
+                        <i class="fa-solid fa-location-dot me-1"></i> Telajung, Cikarang Barat
+                    </span>
+                </div>
+
+                <!-- DESKRIPSI UTAMA PROFIL -->
+                <div class="profile-lead mb-4">
+                    <p class="mb-3">
+                        <strong>RT05 / RW012</strong> merupakan kawasan pemukiman yang terletak di Perumahan Grand Mutiara Gading, Kelurahan Telajung, Kecamatan Cikarang Barat, Kabupaten Bekasi. Dihuni oleh masyarakat yang majemuk, dinamis, dan berwawasan modern, RT 05 senantiasa mengedepankan semangat kebersamaan dan rasa saling menghargai antarwarga.
+                    </p>
+                    <p class="mb-0">
+                        Dalam mewujudkan tata kelola lingkungan yang prima, pengurus RT 05 berfokus pada peningkatan keamanan, keterbukaan informasi, serta digitalisasi pelayanan administrasi publik untuk memberikan kemudahan, kecepatan, dan kenyamanan bagi seluruh warga.
+                    </p>
+                </div>
+
+                <!-- PILAR UTAMA LINGKUNGAN (DENGAN DESKRIPSI MASEING-MASING) -->
+                <div class="pilar-single-box mt-4">
+                    <div class="d-flex flex-column gap-3">
+                        
+                        <!-- Pilar 1 -->
+                        <div class="d-flex align-items-start gap-3 pb-3 border-bottom">
+                            <div class="pilar-icon mt-1">
+                                <i class="fa-solid fa-shield-halved"></i>
+                            </div>
+                            <div>
+                                <div class="pilar-title">Aman & Terpadu</div>
+                                <div class="pilar-sub">Sistem Keamanan Portal</div>
+                                <p class="pilar-desc">
+                                    Mewujudkan lingkungan yang kondusif melalui pengawasan pos keamanan 24 jam, sistem siskamling yang tertata, serta pemanfaatan teknologi pengawasan CCTV di sudut-sudut utama perumahan.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Pilar 2 -->
+                        <div class="d-flex align-items-start gap-3 pb-3 border-bottom">
+                            <div class="pilar-icon mt-1">
+                                <i class="fa-solid fa-users"></i>
+                            </div>
+                            <div>
+                                <div class="pilar-title">Guyub & Rukun</div>
+                                <div class="pilar-sub">Budaya Gotong Royong</div>
+                                <p class="pilar-desc">
+                                    Mempererat silaturahmi antarwarga melalui kegiatan sosial berkala, kerja bakti lingkungan, arisan warga, serta tanggap peduli terhadap sesama tetangga.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Pilar 3 -->
+                        <div class="d-flex align-items-start gap-3 pb-3 border-bottom">
+                            <div class="pilar-icon mt-1">
+                                <i class="fa-solid fa-laptop-code"></i>
+                            </div>
+                            <div>
+                                <div class="pilar-title">Layanan Digital</div>
+                                <div class="pilar-sub">Sistem Informasi Portal</div>
+                                <p class="pilar-desc">
+                                    Mengintegrasikan pelayanan administrasi seperti pengajuan surat pengantar, pendataan warga, serta transparansi laporan kas RT secara terpusat melalui portal berbasis web.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Pilar 4 -->
+                        <div class="d-flex align-items-start gap-3">
+                            <div class="pilar-icon mt-1">
+                                <i class="fa-solid fa-leaf"></i>
+                            </div>
+                            <div>
+                                <div class="pilar-title">Asri & Bersih</div>
+                                <div class="pilar-sub">Lingkungan Terpelihara</div>
+                                <p class="pilar-desc">
+                                    Menjaga kebersihan drainase, keteraturan jadwal pengangkutan sampah, serta program penghijauan area pemukiman demi mewujudkan suasana tempat tinggal yang sehat dan nyaman.
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- FOOTER INFO KARTU -->
+                <div class="pt-3 border-top border-light mt-4 d-flex justify-content-between align-items-center flex-wrap gap-2">
+                    <small class="text-muted">
+                        <i class="fa-solid fa-circle-check text-success me-1"></i> Terbuka, Transparan & Melayani Warga
+                    </small>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</div>
+{% endblock %}

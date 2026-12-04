@@ -1,0 +1,115 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="container py-5">
+    <!-- HEADER -->
+    <div class="text-center mb-5">
+        <span class="badge bg-primary bg-opacity-10 text-primary px-3 py-2 fw-semibold mb-2">Dokumentasi Kita</span>
+        <h2 class="fw-bold text-dark">Galeri Foto Kegiatan</h2>
+        <p class="text-muted">Kumpulan momen kebersamaan, keagamaan, gotong royong, dan acara warga RT 05 / RW 12.</p>
+    </div>
+
+    <!-- FILTER KATEGORI (Opsional Visual) -->
+    <div class="d-flex justify-content-center flex-wrap gap-2 mb-5">
+        <button class="btn btn-primary rounded-pill px-4 btn-sm fw-semibold">Semua Dokumentasi</button>
+        <button class="btn btn-outline-secondary rounded-pill px-4 btn-sm fw-semibold">Kerja Bakti</button>
+        <button class="btn btn-outline-secondary rounded-pill px-4 btn-sm fw-semibold">Perayaan 17an</button>
+        <button class="btn btn-outline-secondary rounded-pill px-4 btn-sm fw-semibold">Keagamaan</button>
+        <button class="btn btn-outline-secondary rounded-pill px-4 btn-sm fw-semibold">Olahraga</button>
+    </div>
+
+    <!-- GRID GALERI -->
+    <div class="row g-4">
+        <!-- Foto 1 -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card border-0 shadow-sm rounded-4 overflow-hidden h-100">
+                <div class="position-relative">
+                    <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=600&auto=format&fit=crop" class="card-img-top" alt="Kerja Bakti" style="height: 220px; object-fit: cover;">
+                    <span class="badge bg-primary position-absolute top-0 end-0 m-3 rounded-pill px-3 py-2">Gotong Royong</span>
+                </div>
+                <div class="card-body p-4">
+                    <small class="text-muted d-block mb-1"><i class="fa-regular fa-calendar me-1"></i> 12 April 2026</small>
+                    <h6 class="fw-bold text-dark mb-2">Kerja Bakti Masal Pembersihan Drainase</h6>
+                    <p class="text-muted small mb-0">Kebersamaan warga RT 05 membersihkan selokan dan pemangkasan pohon jelang musim hujan.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Foto 2 -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card border-0 shadow-sm rounded-4 overflow-hidden h-100">
+                <div class="position-relative">
+                    <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?w=600&auto=format&fit=crop" class="card-img-top" alt="Rapat RT" style="height: 220px; object-fit: cover;">
+                    <span class="badge bg-success position-absolute top-0 end-0 m-3 rounded-pill px-3 py-2">Musyawarah</span>
+                </div>
+                <div class="card-body p-4">
+                    <small class="text-muted d-block mb-1"><i class="fa-regular fa-calendar me-1"></i> 20 Maret 2026</small>
+                    <h6 class="fw-bold text-dark mb-2">Musyawarah Tahunan & Buka Bersama Warga</h6>
+                    <p class="text-muted small mb-0">Rapat rutin pengurus dan warga membahas laporan keuangan kas RT serta silaturahmi.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Foto 3 -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card border-0 shadow-sm rounded-4 overflow-hidden h-100">
+                <div class="position-relative">
+                    <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=600&auto=format&fit=crop" class="card-img-top" alt="Lomba 17an" style="height: 220px; object-fit: cover;">
+                    <span class="badge bg-danger position-absolute top-0 end-0 m-3 rounded-pill px-3 py-2">Olahraga</span>
+                </div>
+                <div class="card-body p-4">
+                    <small class="text-muted d-block mb-1"><i class="fa-regular fa-calendar me-1"></i> 17 Agustus 2025</small>
+                    <h6 class="fw-bold text-dark mb-2">Turnamen Bulutangkis Antar Blok RT 05</h6>
+                    <p class="text-muted small mb-0">Keseruan perlombaan badminton warga dalam rangka memeriahkan HUT Kemerdekaan RI.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Foto 4 -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card border-0 shadow-sm rounded-4 overflow-hidden h-100">
+                <div class="position-relative">
+                    <img src="https://images.unsplash.com/photo-1576765608535-5f04d1e3f289?w=600&auto=format&fit=crop" class="card-img-top" alt="Posyandu" style="height: 220px; object-fit: cover;">
+                    <span class="badge bg-info position-absolute top-0 end-0 m-3 rounded-pill px-3 py-2">Kesehatan</span>
+                </div>
+                <div class="card-body p-4">
+                    <small class="text-muted d-block mb-1"><i class="fa-regular fa-calendar me-1"></i> 15 Februari 2026</small>
+                    <h6 class="fw-bold text-dark mb-2">Kegiatan Posyandu Balita & Penimbangan Rutin</h6>
+                    <p class="text-muted small mb-0">Pelayanan penimbangan, pemberian vitamin, dan imunisasi berkala oleh kader kesehatan RT.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Foto 5 -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card border-0 shadow-sm rounded-4 overflow-hidden h-100">
+                <div class="position-relative">
+                    <img src="https://images.unsplash.com/photo-1509099836639-18ba1795216d?w=600&auto=format&fit=crop" class="card-img-top" alt="Siskamling" style="height: 220px; object-fit: cover;">
+                    <span class="badge bg-warning text-dark position-absolute top-0 end-0 m-3 rounded-pill px-3 py-2">Keamanan</span>
+                </div>
+                <div class="card-body p-4">
+                    <small class="text-muted d-block mb-1"><i class="fa-regular fa-calendar me-1"></i> 05 Januari 2026</small>
+                    <h6 class="fw-bold text-dark mb-2">Patroli Ronda Malam & Pembenahan Pos Ronda</h6>
+                    <p class="text-muted small mb-0">Kegiatan siskamling rutin warga untuk menjaga kebersihan dan kesiapan pos keamanan.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Foto 6 -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card border-0 shadow-sm rounded-4 overflow-hidden h-100">
+                <div class="position-relative">
+                    <img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?w=600&auto=format&fit=crop" class="card-img-top" alt="Senam Bersama" style="height: 220px; object-fit: cover;">
+                    <span class="badge bg-secondary position-absolute top-0 end-0 m-3 rounded-pill px-3 py-2">Sosial</span>
+                </div>
+                <div class="card-body p-4">
+                    <small class="text-muted d-block mb-1"><i class="fa-regular fa-calendar me-1"></i> 10 November 2025</small>
+                    <h6 class="fw-bold text-dark mb-2">Senam Sehat Minggu Pagi Ibu-Ibu PKK</h6>
+                    <p class="text-muted small mb-0">Kegiatan olahraga bersama yang diselenggarakan rutin tiap minggu pagi di lapangan warga.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+{% endblock %}

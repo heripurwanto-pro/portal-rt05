@@ -1,0 +1,78 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="container py-5">
+    <!-- HEADER -->
+    <div class="text-center mb-5">
+        <span class="badge bg-primary bg-opacity-10 text-primary px-3 py-2 fw-semibold mb-2">Lingkungan Asri & Sehat</span>
+        <h2 class="fw-bold text-dark">Kebersihan Lingkungan</h2>
+        <p class="text-muted">Jadwal pengangkutan sampah, pengelolaan limbah, dan kegiatan gotong royong RT 05 / RW 12.</p>
+    </div>
+
+    <!-- JADWAL PENGANGKUTAN SAMPAH -->
+    <div class="card border-0 shadow-sm rounded-4 p-4 mb-5">
+        <h5 class="fw-bold text-dark mb-4 text-center">
+            <i class="fa-solid fa-truck-ramp-box text-primary me-2"></i> Jadwal Pengangkutan Sampah Rumah Tangga
+        </h5>
+
+        <div class="row g-3 text-center">
+            <div class="col-md-4">
+                <div class="p-3 border border-success border-2 bg-success bg-opacity-10 rounded-4">
+                    <span class="badge bg-success mb-2">1x Seminggu</span>
+                    <h5 class="fw-bold text-dark mb-1">Minggu atau Sabtu</h5>
+                    <small class="text-muted">Pengangkutan sampah dapur / rumah tangga rutin oleh petugas kebersihan.</small>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="p-3 border border-warning border-2 bg-warning bg-opacity-10 rounded-4">
+                    <span class="badge bg-warning text-dark mb-2">Waktu Pengambilan</span>
+                    <h5 class="fw-bold text-dark mb-1">09:00 – 15:00 WIB</h5>
+                    <small class="text-muted">Mohon letakkan tempat sampah di depan rumah sebelum pukul 07:00 WIB.</small>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="p-3 border border-info border-2 bg-info bg-opacity-10 rounded-4">
+                    <span class="badge bg-info text-dark mb-2">Anjuran Warga</span>
+                    <h5 class="fw-bold text-dark mb-1">Wadah Tertutup</h5>
+                    <small class="text-muted">Gunakan kantong plastik terikat / tempat sampah tertutup agar tidak diacak hewan.</small>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ATURAN & HIMBAUAN KEBERSIHAN -->
+    <div class="row g-4 mb-5">
+        <div class="col-md-6">
+            <div class="card border-0 shadow-sm rounded-4 p-4 h-100">
+                <h5 class="fw-bold text-dark mb-3">
+                    <i class="fa-solid fa-dumpster-fire text-warning me-2"></i> Penanganan Sampah Khusus & Puing
+                </h5>
+                <ul class="list-unstyled text-secondary mb-0">
+                    <li class="mb-3 d-flex">
+                        <i class="fa-solid fa-triangle-exclamation text-warning me-2 fs-5"></i>
+                        <div><strong>Limbah Bangunan / Puing:</strong> Puing sisa renovasi rumah tidak diangkut oleh truk sampah reguler. Warga wajib mengurus pembuangan mandiri.</div>
+                    </li>
+                    <li class="d-flex">
+                        <i class="fa-solid fa-scissors text-success me-2 fs-5"></i>
+                        <div><strong>Ranting & Rumput Liar:</strong> Sampah tebangan pohon besar atau pembersihan pekarangan harap diikat rapi di depan rumah.</div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="card border-0 shadow-sm rounded-4 p-4 h-100">
+                <h5 class="fw-bold text-dark mb-3">
+                    <i class="fa-solid fa-people-carry-box text-success me-2"></i> Kerja Bakti & Gotong Royong
+                </h5>
+                <p class="text-muted small">Untuk menjaga kebersihan drainase, fasilitas umum, serta mencegah genangan air dan sarang nyamuk, pengurus RT mengadakan kerja bakti berkala.</p>
+                <div class="bg-light p-3 rounded-3">
+                    <div class="fw-bold text-dark mb-1"><i class="fa-solid fa-calendar-check text-primary me-2"></i> Agenda Rutin</div>
+                    <small class="text-muted">Dilaksanakan setiap <strong>Minggu ke-1 tiap Bulan</strong> (dimulai pukul 08:00 WIB).</small>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+{% endblock %}

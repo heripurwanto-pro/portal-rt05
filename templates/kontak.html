@@ -1,0 +1,133 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="container py-5">
+    <!-- HEADER -->
+    <div class="text-center mb-5">
+        <span class="badge bg-primary bg-opacity-10 text-primary px-3 py-2 fw-semibold mb-2">Layanan Komunikasi</span>
+        <h2 class="fw-bold text-dark">Hubungi Kami</h2>
+        <p class="text-muted">Silakan hubungi Pengurus RT 05 / RW 12 atau sampaikan aspirasi dan pertanyaan Anda.</p>
+    </div>
+
+    <div class="row g-4 mb-5">
+        <!-- INFORMASI KONTAK PENGURUS -->
+        <div class="col-lg-5">
+            <div class="card border-0 shadow-sm rounded-4 p-4 h-100">
+                <h5 class="fw-bold text-dark mb-4">
+                    <i class="fa-solid fa-address-card text-primary me-2"></i> Kontak Pengurus RT
+                </h5>
+
+                <!-- Alamat Sekretariat -->
+                <div class="d-flex align-items-start mb-4">
+                    <div class="bg-primary bg-opacity-10 text-primary p-3 rounded-circle me-3">
+                        <i class="fa-solid fa-location-dot fs-5"></i>
+                    </div>
+                    <div>
+                        <h6 class="fw-bold text-dark mb-1">Sekretariat RT 05</h6>
+                        <p class="text-muted small mb-0">Perumahan Grand Mutiara Gading, RT 05 / RW 12, Telajung, Cikarang Barat, Kabupaten Bekasi</p>
+                    </div>
+                </div>
+
+                <!-- Ketua RT -->
+                <div class="d-flex align-items-start mb-4">
+                    <div class="bg-success bg-opacity-10 text-success p-3 rounded-circle me-3">
+                        <i class="fa-solid fa-user-tie fs-5"></i>
+                    </div>
+                    <div>
+                        <h6 class="fw-bold text-dark mb-1">Ketua RT</h6>
+                        <p class="text-muted small mb-1">Bpk. Gunawan</p>
+                        <a href="https://wa.me/6281234567890" target="_blank" class="badge bg-success text-decoration-none py-2 px-3 fw-normal">
+                            <i class="fa-brands fa-whatsapp me-1"></i> WhatsApp Ketua RT
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Sekretaris RT -->
+                <div class="d-flex align-items-start mb-4">
+                    <div class="bg-info bg-opacity-10 text-info p-3 rounded-circle me-3">
+                        <i class="fa-solid fa-user-pen fs-5"></i>
+                    </div>
+                    <div>
+                        <h6 class="fw-bold text-dark mb-1">Sekretaris RT</h6>
+                        <p class="text-muted small mb-1">Bpk. Heri Purwanto</p>
+                        <a href="https://wa.me/6281234567891" target="_blank" class="badge bg-info text-dark text-decoration-none py-2 px-3 fw-normal">
+                            <i class="fa-brands fa-whatsapp me-1"></i> WhatsApp Sekretaris
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Pos Keamanan -->
+                <div class="d-flex align-items-start">
+                    <div class="bg-danger bg-opacity-10 text-danger p-3 rounded-circle me-3">
+                        <i class="fa-solid fa-shield-halved fs-5"></i>
+                    </div>
+                    <div>
+                        <h6 class="fw-bold text-dark mb-1">Pos Keamanan / Security</h6>
+                        <p class="text-muted small mb-1">Siaga 24 Jam - Pos Utama Portal RT 05</p>
+                        <span class="text-danger fw-bold small"><i class="fa-solid fa-phone me-1"></i> 0812-9999-0005</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- FORMULIR PESAN / ASPIRASI -->
+        <div class="col-lg-7">
+            <div class="card border-0 shadow-sm rounded-4 p-4 h-100">
+                <h5 class="fw-bold text-dark mb-2">
+                    <i class="fa-solid fa-paper-plane text-primary me-2"></i> Kirim Pesan / Aspirasi Warga
+                </h5>
+                <p class="text-muted small mb-4">Sampaikan aduan, saran, atau pertanyaan secara langsung kepada pengurus RT.</p>
+
+                <form action="#" method="POST">
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <label class="form-label small fw-semibold text-dark">Nama Lengkap</label>
+                            <input type="text" class="form-control rounded-3" placeholder="Contoh: Didik Sumarsono" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label small fw-semibold text-dark">Blok / No. Rumah</label>
+                            <input type="text" class="form-control rounded-3" placeholder="Contoh: Blok C20 No. 05" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label small fw-semibold text-dark">Nomor WhatsApp</label>
+                            <input type="tel" class="form-control rounded-3" placeholder="0812xxxxxxx" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label small fw-semibold text-dark">Kategori Pesan</label>
+                            <select class="form-select rounded-3">
+                                <option selected>Pertanyaan Umum</option>
+                                <option value="1">Administrasi & Surat</option>
+                                <option value="2">Keamanan & Kebisingan</option>
+                                <option value="3">Kebersihan & Sampah</option>
+                                <option value="4">Kritik & Saran Lingkungan</option>
+                            </select>
+                        </div>
+                        <div class="col-12">
+                            <label class="form-label small fw-semibold text-dark">Isi Pesan</label>
+                            <textarea class="form-control rounded-3" rows="4" placeholder="Tuliskan pesan Anda secara rinci di sini..." required></textarea>
+                        </div>
+                        <div class="col-12 text-end mt-4">
+                            <button type="submit" class="btn btn-primary rounded-pill px-4 py-2 fw-semibold">
+                                <i class="fa-solid fa-paper-plane me-1"></i> Kirim Pesan
+                            </button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- PETA LOKASI LINGKUNGAN -->
+    <div class="card border-0 shadow-sm rounded-4 overflow-hidden">
+        <div class="card-body p-4 pb-3">
+            <h5 class="fw-bold text-dark mb-0">
+                <i class="fa-solid fa-map-location-dot text-primary me-2"></i> Lokasi Wilayah RT 05 - Perumahan Grand Mutiara Gading
+            </h5>
+        </div>
+        <div class="ratio ratio-21x9">
+            <iframe src="https://maps.google.com/maps?q=Perumahan+Grand+Mutiara+Gading,+Telajung,+Kec.+Cikarang+Bar.,+Kabupaten+Bekasi,+Jawa+Barat+17530&t=&z=16&ie=UTF8&iwloc=&output=embed" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </div>
+</div>
+
+{% endblock %}

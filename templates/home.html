@@ -1,0 +1,351 @@
+{% extends "base.html" %}
+
+{% block content %}
+<style>
+    /* Hero Section - Boxed & Proporsional */
+    .hero-ocean {
+        background: linear-gradient(135deg, #0284c7 0%, #1e40af 50%, #0f172a 100%);
+        color: #ffffff;
+        padding: 48px 24px 70px 24px; /* Padding lebih ringkas */
+        position: relative;
+        overflow: hidden;
+        border-radius: 24px; /* Sudut membulat sejajar dengan elemen bawah */
+        box-shadow: 0 12px 30px rgba(15, 23, 42, 0.15);
+    }
+
+    /* Pola Grid / Kotak-kotak Halus */
+    .hero-ocean::before {
+        content: '';
+        position: absolute;
+        top: 0; left: 0; right: 0; bottom: 0;
+        background-image: 
+            linear-gradient(to right, rgba(255, 255, 255, 0.08) 1px, transparent 1px),
+            linear-gradient(to bottom, rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+        background-size: 32px 32px;
+        pointer-events: none;
+    }
+
+    /* Hiasan Ombak Laut (SVG Wave Effect) */
+    .hero-wave {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        overflow: hidden;
+        line-height: 0;
+        pointer-events: none;
+    }
+
+    .hero-wave svg {
+        position: relative;
+        display: block;
+        width: calc(100% + 1.3px);
+        height: 40px;
+    }
+
+    .hero-title {
+        font-weight: 800;
+        letter-spacing: -0.02em;
+        font-size: 2.1rem;
+        color: #ffffff;
+        text-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+    }
+
+    .hero-subtitle {
+        color: #e0f2fe;
+        font-size: 0.98rem;
+        max-width: 650px;
+        margin: 0 auto;
+        line-height: 1.6;
+        opacity: 0.95;
+    }
+
+    /* Glassmorphism Search Input */
+    .search-box-wrap {
+        max-width: 520px;
+        margin: 22px auto 0;
+        position: relative;
+        z-index: 2;
+    }
+
+    .custom-search-input {
+        background: rgba(255, 255, 255, 0.15);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        border-radius: 14px;
+        padding: 5px 5px 5px 16px;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+        transition: all 0.3s ease;
+    }
+
+    .custom-search-input:focus-within {
+        background: rgba(255, 255, 255, 0.25);
+        border-color: #ffffff;
+        box-shadow: 0 0 25px rgba(255, 255, 255, 0.3);
+    }
+
+    .custom-search-input input {
+        color: #ffffff !important;
+    }
+
+    .custom-search-input input::placeholder {
+        color: #bae6fd;
+    }
+
+    /* Floating Stats Bar */
+    .stats-overlap {
+        margin-top: -30px;
+        position: relative;
+        z-index: 10;
+    }
+
+    .stat-badge-clean {
+        background: #ffffff;
+        border: 1px solid #e2e8f0;
+        border-radius: 16px;
+        padding: 16px 18px;
+        box-shadow: 0 10px 25px rgba(15, 23, 42, 0.05);
+        height: 100%;
+        transition: all 0.25s ease;
+    }
+
+    .stat-badge-clean:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 14px 30px rgba(15, 23, 42, 0.08);
+    }
+
+    .icon-box-soft {
+        width: 44px;
+        height: 44px;
+        border-radius: 12px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.1rem;
+        flex-shrink: 0;
+    }
+
+    /* Equal Height Card Styling */
+    .card-equal {
+        background: #ffffff;
+        border: 1px solid #e2e8f0;
+        border-radius: 20px;
+        padding: 30px;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        height: 100%;
+    }
+
+    /* Notice Cards */
+    .notice-card {
+        background: #f8fafc;
+        border-left: 4px solid #2563eb;
+        border-radius: 0 12px 12px 0;
+        padding: 16px 18px;
+        transition: transform 0.2s ease;
+    }
+
+    .notice-card:hover {
+        transform: translateX(3px);
+    }
+
+    .notice-card.warning {
+        border-left-color: #f59e0b;
+    }
+
+    /* Penulisan Justify (Rata Kiri Kanan) */
+    .text-justify {
+        text-align: justify;
+        text-justify: inter-word;
+    }
+</style>
+
+<!-- HERO SECTION (SEJATI & SEJAJAR CONTAINER) -->
+<div class="container mt-4">
+    <section class="hero-ocean text-center">
+        <div class="position-relative z-1">
+            <h1 class="hero-title mb-2">Selamat Datang di Portal Lingkungan RT 05</h1>
+            <p class="hero-subtitle">
+                Mewujudkan lingkungan pemukiman yang aman, rukun, transparan, dan berbasis layanan digital untuk seluruh warga Perumahan Grand Mutiara Gading RT05 RW012, Kelurahan Telajung, Kecamatan Cikarang Barat, Kabupaten Bekasi.
+            </p>
+
+            <!-- Search Bar -->
+            <div class="search-box-wrap">
+                <form action="{{ url_for('data_warga') }}" method="GET">
+                    <div class="custom-search-input d-flex align-items-center">
+                        <i class="fa-solid fa-magnifying-glass text-white-50 me-2"></i>
+                        <input type="text" name="q" class="form-control border-0 shadow-none bg-transparent" placeholder="Cari nama warga, nomor rumah, atau blok..." aria-label="Cari Data">
+                        <button class="btn btn-warning text-dark px-4 rounded-3 fw-bold flex-shrink-0" type="submit">
+                            Cari
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <!-- Hiasan Ombak Laut -->
+        <div class="hero-wave">
+            <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M0,0 C150,90 350,-40 500,40 C650,120 900,10 1200,40 L1200,120 L0,120 Z" fill="#ffffff" opacity="0.12"></path>
+                <path d="M0,20 C200,100 450,-20 700,60 C950,140 1050,20 1200,50 L1200,120 L0,120 Z" fill="#f8fafc" opacity="0.25"></path>
+            </svg>
+        </div>
+    </section>
+</div>
+
+<!-- STATS RINGKAS -->
+<section class="stats-overlap mb-5">
+    <div class="container">
+        <div class="row g-3">
+            <div class="col-6 col-md-3">
+                <div class="stat-badge-clean d-flex align-items-center gap-3">
+                    <div class="icon-box-soft bg-primary bg-opacity-10 text-primary">
+                        <i class="fa-solid fa-house-user"></i>
+                    </div>
+                    <div>
+                        <h5 class="fw-bold text-dark mb-0">65+</h5>
+                        <small class="text-muted">Kepala Keluarga</small>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="stat-badge-clean d-flex align-items-center gap-3">
+                    <div class="icon-box-soft bg-success bg-opacity-10 text-success">
+                        <i class="fa-solid fa-users"></i>
+                    </div>
+                    <div>
+                        <h5 class="fw-bold text-dark mb-0">210+</h5>
+                        <small class="text-muted">Total Warga</small>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="stat-badge-clean d-flex align-items-center gap-3">
+                    <div class="icon-box-soft bg-warning bg-opacity-10 text-warning">
+                        <i class="fa-solid fa-calendar-check"></i>
+                    </div>
+                    <div>
+                        <h5 class="fw-bold text-dark mb-0">2 Agenda</h5>
+                        <small class="text-muted">Bulan Ini</small>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="stat-badge-clean d-flex align-items-center gap-3">
+                    <div class="icon-box-soft bg-info bg-opacity-10 text-info">
+                        <i class="fa-solid fa-shield-cat"></i>
+                    </div>
+                    <div>
+                        <h5 class="fw-bold text-dark mb-0">Aman</h5>
+                        <small class="text-muted">Status Keamanan</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- MAIN CONTENT: SAMBUTAN & PENGUMUMAN (PRESISI SAMA TINGGI) -->
+<div class="container mb-5">
+    <div class="row g-4 align-items-stretch">
+        
+        <!-- Kiri: Sambutan Ketua RT05 / RW012 -->
+        <div class="col-lg-6">
+            <div class="card-equal">
+                <div>
+                    <div class="d-flex align-items-center gap-3 mb-3">
+                        <div class="icon-box-soft bg-primary text-white rounded-circle">
+                            <i class="fa-solid fa-user-tie"></i>
+                        </div>
+                        <div>
+                            <h5 class="fw-bold text-dark mb-0">Sambutan Ketua RT05 / RW012</h5>
+                            <small class="text-muted">Periode Masa Bakti 2024 – 2027</small>
+                        </div>
+                    </div>
+
+                    <hr class="my-3 text-muted opacity-25">
+
+                    <div class="text-secondary text-justify" style="line-height: 1.75; font-size: 0.95rem;">
+                        <p class="mb-3">
+                            <strong>Assalamu’alaikum Wr. Wb.</strong>,
+                            </p>
+                        <p class="mb-3">
+                            Salam sejahtera untuk kita semua.
+                        </p>
+                        <p class="mb-3">
+                            Puji dan syukur marilah kita panjatkan ke hadirat Tuhan Yang Maha Esa. Selamat datang di Portal Resmi Sistem Informasi Digital RT 05 / RW 12 Perumahan Grand Mutiara Gading. Platform ini hadir sebagai wujud komitmen pengurus dalam menghadirkan transparansi publik, efisiensi administrasi, serta kemudahan akses layanan informasi bagi seluruh warga.
+                        </p>
+                        <p class="mb-3">
+                            Melalui kebersamaan dan pemanfaatan teknologi modern ini, kami mengajak seluruh elemen masyarakat untuk terus mempererat tali silaturahmi serta berpartisipasi aktif dalam menjaga keamanan, kebersihan, dan kerukunan lingkungan kita tercinta.
+                        </p>
+                        <p class="mb-0">
+                            <strong>Wassalamu’alaikum Wr. Wb.</strong>.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="pt-3 border-top border-light mt-3">
+                    <span class="badge bg-light text-secondary border">
+                        <i class="fa-solid fa-building-flag me-1"></i> Perumahan Grand Mutiara Gading
+                    </span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Kanan: Pengumuman Warga -->
+        <div class="col-lg-6">
+            <div class="card-equal">
+                <div>
+                    <div class="d-flex align-items-center justify-content-between mb-3">
+                        <h5 class="fw-bold text-dark mb-0 d-flex align-items-center gap-2">
+                            <i class="fa-solid fa-bullhorn text-warning fs-5"></i>
+                            Pengumuman Warga
+                        </h5>
+                        <a href="{{ url_for('kegiatan') }}" class="small text-primary text-decoration-none fw-semibold">Lihat Semua</a>
+                    </div>
+
+                    <div class="d-flex flex-column gap-3">
+                        <!-- Pengumuman 1 -->
+                        <div class="notice-card warning">
+                            <div class="d-flex justify-content-between align-items-center mb-1.5">
+                                <small class="fw-bold text-warning-emphasis">
+                                    <i class="fa-regular fa-calendar me-1"></i>16 Agustus 2026
+                                </small>
+                                <span class="badge bg-warning bg-opacity-20 text-dark" style="font-size: 0.72rem;">Penting</span>
+                            </div>
+                            <h6 class="fw-bold text-dark mb-1 fs-6">Kerja Bakti Kebersihan Persiapan HUT RI Ke-81</h6>
+                            <p class="small text-muted mb-0" style="line-height: 1.5;">
+                                Diharapkan partisipasi dan kehadiran seluruh warga di tiap blok masing-masing mulai pukul 07.00 WIB.
+                            </p>
+                        </div>
+
+                        <!-- Pengumuman 2 -->
+                        <div class="notice-card">
+                            <div class="d-flex justify-content-between align-items-center mb-1.5">
+                                <small class="fw-bold text-primary">
+                                    <i class="fa-regular fa-calendar me-1"></i>17 Agustus 2026
+                                </small>
+                                <span class="badge bg-primary bg-opacity-10 text-primary" style="font-size: 0.72rem;">Kegiatan</span>
+                            </div>
+                            <h6 class="fw-bold text-dark mb-1 fs-6">Peringatan HUT RI ke-81 Lingkungan RT 05</h6>
+                            <p class="small text-muted mb-0" style="line-height: 1.5;">
+                                Agenda perlombaan anak-anak, Camping Ground, serta Acara Malam Puncak RT 05.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pt-3 border-top border-light mt-3 text-end">
+                    <small class="text-muted fs-7">
+                        <i class="fa-solid fa-circle-info me-1"></i>Diperbarui secara berkala oleh Sekretaris RT05
+                    </small>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+{% endblock %}
